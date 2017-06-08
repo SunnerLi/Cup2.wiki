@@ -48,7 +48,7 @@ The training data of UNet model are laid under the `img/unet/train` folder. You 
 The name of original image: <the_index_of_image>.png
 The name of ground truth  : <the_index_of_image>.g.png
 ```
-Especially, the `index of image` should be the same between the original image and its ground truth. 
+Especially, the `index_of_image` should be the same between the original image and its ground truth. 
 
 <br/>
 
