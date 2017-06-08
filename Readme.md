@@ -42,6 +42,7 @@ $ python main.py
 
 Train by Your Image
 ---
+##### UNet
 The training data of UNet model are laid under the `img/unet/train` folder. You should follow the name rule. 
 ```
 The name of original image: <the_index_of_image>.png
