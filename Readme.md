@@ -13,6 +13,9 @@ This is the final program of computer vision. First, the program should draw the
 Idea
 ---
 ![](https://github.com/SunnerLi/Cup2/blob/master/img/readme_img/cup_structure.jpg)
+
+<br/>
+
 The whole tasks can be divide as two parts: segmentation and classification. This program refer the UNet structure to build a de-convolutional neural network which can get the segmentation graph. Next, the thinking of YOLO is used to build the convolutional neural network that the grids should predict the object scores. 
 
 In the implementation of scoring model, there're two structure we have provided: simple one and simplified VGG16. You can set the `use_VGG` flag to switch the structure. 
