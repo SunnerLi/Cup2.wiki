@@ -1,3 +1,3 @@
 # Cup2
 
-[](./img/readme_img/cup_recog.gif)
+![](./img/readme_img/cup_recog.gif)
