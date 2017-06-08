@@ -64,3 +64,7 @@ $ cd .
 $ rm * dat/
 $ python parse.py
 ```
+
+How to Label
+---
+There's no program can help you to label the training data of UNet. However, you can use [this](https://github.com/tzutalin/labelImg) to generate the `.xml` files toward ScoreNet. The label program can generate the PASCAL-format xml file which is the only acceptable format in this project. 
