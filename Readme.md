@@ -1,6 +1,6 @@
 # Cup2
 [![Packagist](https://img.shields.io/badge/Python-2.7-blue.svg)]() 
-[![Packagist](https://img.shields.io/badge/Keras-2.0.4-blue.svg)]()   
+[![Packagist](https://img.shields.io/badge/Keras-2.0.4-blue.svg)]()
 [![Packagist](https://img.shields.io/badge/Keras_Backend-Tensorflow-brightgreen.svg)]()
 [![Packagist](https://img.shields.io/badge/Tensorflow-1.1.0-blue.svg)]()</br>   
 
