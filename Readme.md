@@ -1,6 +1,9 @@
 # Cup2
 
-![](./img/readme_img/cup_recog.gif)
+<p align="center">
+  <img src="./img/readme_img/cup_recog.gif" width=240 height=135/>
+</p> 
+
 
 Abstract
 ---
