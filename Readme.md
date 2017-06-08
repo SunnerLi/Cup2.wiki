@@ -9,3 +9,7 @@ Abstract
 ---
 
 This is the final program of computer vision. First, the program should draw the boundary of the gate, flower or other building. Second, the program should draw the bounding box toward each object. Next, the program might capture the butterfly. The last acquirement is recognizing the types of the object.    
+
+Idea
+---
+The whole tasks can be divide as two parts: segmentation and classification. This program refer the UNet structure to build a de-convolutional neural network which can get the segmentation graph. Next, the thinking of YOLO is used to build the convolutional neural network that the grids should predict the object scores. 
