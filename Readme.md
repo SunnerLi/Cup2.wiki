@@ -49,3 +49,18 @@ The name of original image: <the_index_of_image>.png
 The name of ground truth  : <the_index_of_image>.g.png
 ```
 Especially, the `index of image` should be the same between the original image and its ground truth. 
+
+<br/>
+
+#### ScoreNet
+The training image are located under the `img/scorenet/` folder, and the corresponding description file are located under the `xml/` folder. There is no any rule of naming. But you should double check the name of each pair should be the same. For example:
+```
+The example name of image       : SAMPLE_NAME.bmp
+The corresponding name should be: SAMPLE_NAME.xml
+```
+After you ready to put your files, generate the `.dat` description file by the following command to ensure the number of `.dat` file should be the same as the images. 
+```
+$ cd .
+$ rm * dat/
+$ python parse.py
+```
