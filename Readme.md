@@ -1,7 +1,7 @@
 # Cup2
 
 <p align="center">
-  <img src="./img/readme_img/cup_recog.gif" width=240 height=135/>
+  <img src="https://raw.githubusercontent.com/SunnerLi/Cup2/master/img/readme_img/cup_recog.gif?token=AK99R1f9GVRjjumWtjfFQAIUJOVFj0Wvks5ZQpqAwA%3D%3D" width=240 height=135/>
 </p> 
 
 
