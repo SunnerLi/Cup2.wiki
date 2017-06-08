@@ -13,3 +13,23 @@ This is the final program of computer vision. First, the program should draw the
 Idea
 ---
 The whole tasks can be divide as two parts: segmentation and classification. This program refer the UNet structure to build a de-convolutional neural network which can get the segmentation graph. Next, the thinking of YOLO is used to build the convolutional neural network that the grids should predict the object scores. 
+
+
+Usage
+---
+Train the segmentation model:
+```
+$ cd train
+$ python unet_train.py
+```
+
+Train the classification model:
+```
+$ cd train
+$ python scorenet.py
+```
+
+Run demo:
+```
+$ python main.py
+```
