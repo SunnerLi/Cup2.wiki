@@ -16,7 +16,7 @@ Idea
 
 <br/>
 
-The whole tasks can be divide as two parts: segmentation and classification. This program refer the UNet structure to build a de-convolutional neural network which can get the segmentation graph. Next, the thinking of YOLO is used to build the convolutional neural network that the grids should predict the object scores. 
+The whole tasks can be divide as two parts: segmentation and classification. This program refer the UNet structure to build a convolutional neural network with downsample and upsample technique. This model can get the segmentation graph in advance. Next, the thinking of YOLO is used to build the convolutional neural network that the grids should predict the object scores. 
 
 In the implementation of scoring model, there're two structure we have provided: simple one and simplified VGG16. You can set the `use_VGG` flag to switch the structure. 
 
@@ -39,3 +39,12 @@ Run demo:
 ```
 $ python main.py
 ```
+
+Train by Your Image
+---
+The training data of UNet model are laid under the `img/unet/train` folder. You should follow the name rule. 
+```
+The name of original image: <the_index_of_image>.png
+The name of ground truth  : <the_index_of_image>.g.png
+```
+Especially, the `index of image` should be the same between the original image and its ground truth. 
